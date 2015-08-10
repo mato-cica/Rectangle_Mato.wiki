@@ -1,2 +1,39 @@
 [[https://drive.google.com/open?id=0B8xXgM9l-5RiLVF0dG9SQ0paTjA]]
-
+<p>
+<img src="http://www.w3schools.com/images/w3schools_green.jpg" alt="Program structure" style="float:right;">
+The image will float to the right of the text. Jedan dav tri četiri pet šest sedam osam To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
+</p>
+https://www.facebook.com/photo.php?fbid=10207397651363580&set=a.1397996794038.2056543.1355804830&type=1
+<p>
+<img src="https://www.flickr.com/photos/62040169@N02/20277283179" alt="Program structure" style="float:right;">
+The image will float to the right of the text.
+</p>
+<a href="default.asp">
+  <img src="smiley.gif" alt="HTML tutorial" style="width:42px;height:42px;border:0;">
+</a>
+<img src="http://www.w3schools.com/images/w3schools_green.jpg" alt="W3Schools.com">
+<table>
+  <colgroup>
+    <col span="2" style="background-color:red">
+    <col style="background-color:yellow">
+  </colgroup>
+  <tr>
+    <th>ISBN</th>
+    <th>Title</th>
+    <th>Price</th>
+  </tr>
+  <tr>
+    <td>3476896</td>
+    <td>My first HTML</td>
+    <td>$53</td>
+  </tr>
+  <tr>
+    <td>5869207</td>
+    <td>My first CSS</td>
+    <td>$49</td>
+  </tr>
+</table>
+<div style="color:#0000FF">
+  <h3>This is a heading</h3>
+  <p>This is a paragraph.</p>
+</div>
