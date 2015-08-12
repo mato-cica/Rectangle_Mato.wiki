@@ -1,3 +1,5 @@
+See http://mato-cica.github.io/Rectangle_Mato/.
+<!--
 [[https://drive.google.com/open?id=0B8xXgM9l-5RiLVF0dG9SQ0paTjA]]
 <p>
 <img src="http://www.w3schools.com/images/w3schools_green.jpg" alt="Program structure" style="float:right;">
@@ -37,3 +39,4 @@ The image will float to the right of the text.
   <h3>This is a heading</h3>
   <p>This is a paragraph.</p>
 </div>
+-->
